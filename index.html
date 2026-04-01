@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA Calculator - Premium Edition</title>
+    <link rel="stylesheet" href="gpa-calculator.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">GPA Calculator</h1>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                    <svg class="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <main class="main">
+            <!-- Subjects Container -->
+            <div class="subjects-section">
+                <div class="section-header">
+                    <h2>Add Your Courses</h2>
+                    <button class="btn btn-primary" id="addSubjectBtn">+ Add Course</button>
+                </div>
+
+                <div class="subjects-list" id="subjectsList">
+                    <!-- Subject rows will be added here -->
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section">
+                <div class="result-card">
+                    <div class="result-item">
+                        <label>Total Credit Hours</label>
+                        <p class="result-value" id="totalCredits">0</p>
+                    </div>
+                </div>
+
+                <div class="result-card gpa-card">
+                    <div class="result-item">
+                        <label>Your GPA</label>
+                        <p class="gpa-value" id="gpaResult">0.00</p>
+                        <p class="gpa-label" id="gpaLabel">---</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-secondary" id="resetBtn">Clear All</button>
+                <button class="btn btn-success" id="saveBtn">Save Progress</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="gpa-calculator.js"></script>
+</body>
+</html>
